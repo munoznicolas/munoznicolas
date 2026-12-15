@@ -28,22 +28,12 @@ I build backend services, distributed applications, and practical enterprise int
 
 ---
 
-### Technical Writing
-
-Read deep-dive engineering articles on [munoznicolas.github.io/Portfolio/articles/](https://munoznicolas.github.io/Portfolio/articles/):
-
-- [Building a Browser-Based Computer Vision Pipeline with ONNX Runtime](https://munoznicolas.github.io/Portfolio/articles/onnx-runtime-web-cv-pipeline/)
-- [Designing Multi-Tenant Isolation and Enterprise Integrations in .NET 10 on AWS](https://munoznicolas.github.io/Portfolio/articles/multi-tenant-dotnet10-aws-lambda-dynamodb/)
-- [Building an Authoritative Multiplayer Backend with WebSockets & Redis Adapter](https://munoznicolas.github.io/Portfolio/articles/authoritative-websocket-multiplayer-redis/)
-
----
-
 ### Core Engineering Stack
 
 - **Backend & Systems:** C# / .NET 10, ASP.NET Core, Node.js, TypeScript, Go, REST, WebSockets (Socket.io), gRPC/JSON-RPC
 - **Data & Messaging:** PostgreSQL / PostGIS, DynamoDB, MongoDB, Redis, Transactional Outbox, Idempotency & DLQ patterns
 - **Cloud, IaC & Delivery:** AWS (Lambda, API Gateway, SQS), Docker, Terraform, GitHub Actions, OpenTelemetry
-- **Frontend & Edge:** Angular, Astro, Tailwind CSS, ONNX Runtime Web (WASM), Chrome Extensions (MV3), Playwright E2E
+- **Frontend & Edge:** Angular, Tailwind CSS, ONNX Runtime Web (WASM), Chrome Extensions (MV3), Playwright E2E
 
 ---
 
